@@ -1,0 +1,51 @@
+{
+  "name": "txscope",
+  "version": "1.0.0",
+  "description": "Interactive database transaction isolation, MVCC version-chain, and Adya dependency serialization graph (DSG) analyzer.",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "bin": {
+    "txscope": "./dist-cli/cli.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "build:web": "vite build",
+    "build:cli": "tsc -p tsconfig.build.json",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "node ./dist-cli/cli.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "database",
+    "mvcc",
+    "transactions",
+    "isolation-levels",
+    "serializable",
+    "snapshot-isolation",
+    "ssi",
+    "2pl",
+    "deadlock",
+    "adya",
+    "dsg",
+    "concurrency"
+  ]
+}

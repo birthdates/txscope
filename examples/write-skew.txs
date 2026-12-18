@@ -1,0 +1,10 @@
+NAME Dual-Account Overdraft Skew
+INVARIANT checking + savings >= 0
+INIT checking=100, savings=100
+
+T1: BEGIN; R(checking); R(savings)
+T2: BEGIN; R(checking); R(savings)
+T1: W(checking, -100)
+T2: W(savings, -100)
+T1: COMMIT
+T2: COMMIT
